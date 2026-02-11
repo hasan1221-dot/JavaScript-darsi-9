@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 1s ease, color 1s ease;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body.dark {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: #ffffff;
+}
+
+body.dark .container {
+    background-color: #2d2d2d;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+}
+
+body.dark .theme-info {
+    background-color: #1a1a1a;
+    border-color: #444;
+}
+
+body.dark .dark-btn {
+    background-color: #444;
+    border-color: #666;
+}
+body.light {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    color: #333333;
+}
+
+body.light .container {
+    background-color: #ffffff;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+body.light .theme-info {
+    background-color: #f9f9f9;
+    border-color: #ddd;
+}
+
+body.light .light-btn {
+    background-color: #fff;
+    border-color: #ddd;
+}
+body.green {
+    background: linear-gradient(135deg, #1a5f2f 0%, #2d8a4f 100%);
+    color: #e0f5dc;
+}
+
+body.green .container {
+    background-color: #2d8a4f;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+body.green .theme-info {
+    background-color: #1a5f2f;
+    border-color: #4da66f;
+}
+
+body.green .green-btn {
+    background-color: #1a5f2f;
+    border-color: #4da66f;
+}
+
+.container {
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    min-width: 400px;
+    max-width: 500px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    opacity: 0.9;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.theme-btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+    border: 2px solid;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 1s ease;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: inherit;
+}
+
+.theme-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.theme-btn:active {
+    transform: translateY(0);
+}
+
+.theme-info {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid;
+    transition: all 1s ease;
+}
+
+.theme-name {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+#current-theme {
+    margin: 15px 0;
+    font-size: 1rem;
+}
